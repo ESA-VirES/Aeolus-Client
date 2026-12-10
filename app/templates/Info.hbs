@@ -7,53 +7,62 @@
     <div class="modal-body modal-body-about">
         <p style="font-size:1.4em">The Virtual Research Environment (VirES)</p>
         <p>
-          VirES for Aeolus is a highly interactive data manipulation and retrieval interface for <a target="_blank" rel="noopener" href="http://www.esa.int/Our_Activities/Observing_the_Earth/Aeolus/Introducing_Aeolus">ESA's Aeolus mission</a> baseline products, officially released by the European Space Agency. It includes tools for studying various atmospheric parameters, in space and time, measured by the Aeolus satellite.
+          VirES for Aeolus is a highly interactive data manipulation and retrieval interface for <a target="_blank" rel="noopener" href="https://earth.esa.int/eogateway/missions/aeolus">ESA's Aeolus mission</a> products. It includes tools for studying various atmospheric parameters, in space and time, measured by the Aeolus satellite throughout its mission.
+        </p>
+        <p>
+          The VirES for Aeolus Web client provides easy access to ESA's Aeolus mission data through the web browser without the need of any software installation. The web client offers on the one side an interactive 3D globe where the measured curtains can be previewed and a very flexible and configurable analytics panel where different plots can be generated.
         </p>
         <p>
           VirES for Aeolus allows the interactive, online examination and analysis of the Aeolus datasets, utilizing VirES' peculiar filtering and subsetting mechanisms. <br>
         </p>
         <p>
-          <b>Detailed tutorial slides can be accessed <a href="/eoxs_static/other/Vires_Aeolus_Tutorial.pdf" target="_blank" rel="noopener">here</a>.</b>
+          <b>Detailed tutorial slides on service usage can be accessed <a href="/eoxs_static/other/Vires_Aeolus_Tutorial.pdf" target="_blank" rel="noopener">here</a>.</b>
         </p>
-    <p style="font-size:1.4em">Data</p>
+
+        <p style="font-size:1.4em">VirES for Aeolus - Virtual Research Environment (VRE)</p>
         <p>
-          The data accessible on VirES consists of the newest baseline products available and any new data will appear within 4 hours of generation.
-        </p>
-        <p>
-          The following Aeolus products are publicly available to all users after registration:
-        </p>
-        <p>
+          The VirES for Aeolus VRE is the latest extension to the service to allow easier and in-depth data exploitation.
+          This is achieved by providing following service aspects:
           <ul>
-            <li style="list-style-type: circle;">
+            <li style="list-style-type: circle;">a dedicated and pre-configured JupyterLab environment for each user - <a target="_blank" rel="noopener" href="https://vre.aeolus.services">https://vre.aeolus.services</a></li>
+            <li style="list-style-type: circle;">a powerful data access python API - <a target="_blank" rel="noopener" href="https://viresclient.readthedocs.io/">VirES Python Client</a></li>
+            <li style="list-style-type: circle;">an extensive set of examples and documentation - <a target="_blank" rel="noopener" href="https://notebooks.aeolus.services">https://notebooks.aeolus.services</a></li>
+          </ul>
+        </p>
+
+        <p style="font-size:1.4em">ESA's Aeolus mission</p>
+        <p>
+          ESA's Earth Explorer, Aeolus, was launched into space on 22 August 2018 and operated successfully until the end of its operational mission in 2023, concluding with a historic assisted atmospheric re-entry on 28 July 2023. As a pioneering mission, Aeolus provided novel global observations of wind profiles from the surface up to 30 km altitude.
+          Although there are several ways of measuring wind from space, Aeolus utilised the active Doppler Wind Lidars (DWL) method. It was the first satellite mission to provide direct wind profile observations in clear air, inside thin clouds and aerosol layers and on top of thick clouds globally. In addition, the DWL provided information on cloud top heights and the vertical distribution of thin clouds and aerosol.
+        </p>
+        <p>
+          An overview about the Aeolus satellite and its instruments, the Aeolus data products and more detailed information about the Aeolus mission can be found <a target="_blank" rel="noopener" href="https://earth.esa.int/eogateway/missions/aeolus">here</a>.
+        </p>
+
+        <p style="font-size:1.4em">Data</p>
+        <p>
+          All Aeolus products in VirES are available to registered users (including both nominal mission and End of Life (EOL) collections for Level 1B, Level 2A, Level 2B, and Level 2C):
+        </p>
+        <ul>
+          <li style="list-style-type: circle;">
+            <b>Level 1A:</b> Raw/engineering data product, accessible exclusively through the Machine-to-Machine (M2M) interface (e.g., using the VirES Python Client). A demonstration on accessing L1A data is available in this <a target="_blank" rel="noopener" href="https://notebooks.aeolus.services/notebooks/03f1_demo-ald_u_n_1a">Jupyter notebook</a>.
+          </li>
+          <li style="list-style-type: circle;">
             <b>Level 1B:</b> Preliminary HLOS (Horizontal Line of Sight) wind observations for Rayleigh and Mie receivers. Standard atmospheric correction (Rayleigh channel), receiver response and bias correction applied.
-            </li>
-            <li style="list-style-type: circle;">
+          </li>
+          <li style="list-style-type: circle;">
             <b>Level 2A: Scientific aerosol/cloud profile product for users.</b> Geo-located consolidated backscatter and extinction profiles backscatter-to-extinction and lidar ratio per observation, scene classification, and scene heterogeneity index and attenuated backscatter on measurement level.
-            </li>
-            <li style="list-style-type: circle;">
+          </li>
+          <li style="list-style-type: circle;">
             <b>Level 2B: Scientific wind product for users.</b> Geo-located consolidated HLOS wind observation with actual atmospheric correction applied to Rayleigh channel.
-            </li>
-            <li style="list-style-type: circle;">
+          </li>
+          <li style="list-style-type: circle;">
             <b>Level 2C:</b> Aeolus assisted wind fields resulting from NWP (Numerical Weather Prediction) assimilation processing. Data co-located time and space with Aeolus wind observations. Product generated by ECMWF.
-            </li>
-          </ul>
-          <p>Access to the following other products of Aeolus is limited to dedicated expert groups:</p>
-          <ul>
-            <li style="list-style-type: circle;">
-            AUX MRC, AUX RRC products (Mie/Rayleigh response calibration).
-            </li>
-            <li style="list-style-type: circle;">
-            AUX ISR products (Instrument Spectral Registration).
-            </li>
-            <li style="list-style-type: circle;">
-            AUX ZWC (Zero-Wind Calibration).
-            </li>
-            <li style="list-style-type: circle;">
-            AUX_MET products (meteorological information).
-            </li>
-          </ul>
-        </p>
-        <p>Should you need access to such products, please contact <a href="mailto:EOHelp@esa.int?subject=[VirES-Aeolus]:&nbsp;">EOHelp@esa.int</a>. The request requires approval by the Aeolus Mission Manager.</p>
+          </li>
+          <li style="list-style-type: circle;">
+            <b>Auxiliary calibration and meteorological products:</b> AUX MRC, AUX RRC (Mie/Rayleigh response calibration), AUX ISR (Instrument Spectral Registration), AUX ZWC (Zero-Wind Calibration), and AUX_MET (meteorological information) products.
+          </li>
+        </ul>
         <p>
           The relevant documentation for each of the products can be downloaded from the Aeolus Data Description section on ESA Earth Online (<a target="_blank" rel="noopener" href="https://earth.esa.int/eogateway/missions/aeolus">https://earth.esa.int/eogateway/missions/aeolus</a>).
         </p>
@@ -61,20 +70,22 @@
           In addition:
           <ul>
             <li style="list-style-type: circle;">
-              The ADAM products have been collected from the ADAM database ( <a target="_blank" rel="noopener" href="http://adam.noveltis.com/">adam.noveltis.com</a> ), and were produced by the ADAM team under the European Space Agency (ESA) study contract Nr C4000102979. 
+              The ADAM products have been collected from the ADAM database ( <a target="_blank" rel="noopener" href="https://adam.noveltis.com/">adam.noveltis.com</a> ), and were produced by the ADAM team under the European Space Agency (ESA) study contract Nr C4000102979. 
             </li>
           </ul>
         </p>
-
-    <p style="font-size:1.4em">Service Information</p>
         <p>
-          Detailed information about the Aeolus data and the presented paramters, about the calculation of new parameters, and about the algorithms used in the VirES-Aeolus context can be found in <a href="/eoxs_static/other/VirES-Aeolus_System_Information_0.2.pdf" target="_blank" rel="noopener">this document</a>.
+          The data accessible on VirES comprises the mission dataset with the latest reprocessed baselines available, with ESA MAAP serving as the source of truth.
         </p>
 
+        <p style="font-size:1.4em">Service Information</p>
+        <p>
+          Detailed information about the Aeolus data and the presented parameters, about the calculation of new parameters, and about the algorithms used in the VirES-Aeolus context can be found in <a href="/eoxs_static/other/VirES-Aeolus_System_Information_0.2.pdf" target="_blank" rel="noopener">this document</a>.
+        </p>
 
         <p style="font-size:1.4em">Questions?</p>
         <p>
-          Have a look at our <a target="_blank" href="/faq">Frequently asked Questions</a>. For any further questions or ideas on how we can improve feel free to contact us at <a href="mailto:feedback@vires.services?subject=[VirES-Aeolus]:&nbsp;">feedback@vires.services</a>
+          Have a look at our <a target="_blank" href="/faq">Frequently asked Questions</a>. For any further questions or ideas on how we can improve feel free to contact us at <a href="mailto:feedback@vires.services?subject=[VirES-Aeolus]:&nbsp;">feedback@vires.services</a>.
         </p>
         <div class="row" style="margin-top:30px;">
           <div class="col-md-3" style="text-align:center;"><a target="_blank" href="//eox.at"><img style="height:32px;vertical-align: center" src="/eoxs_static/workspace/images/logos/EOX_Logo.png" alt="EOX IT Services GmbH logo"></a></div>
@@ -93,7 +104,7 @@
     <div class="text-muted" style="text-align: center; margin-top:-2em; position: relative;">
         <a style="display:inline; margin-right:5px;" href="/data_terms" target="_blank" rel="noopener">ESA Data Terms</a> |
         <a style="display:inline; margin-left:5px;" href="/service_terms" target="_blank" rel="noopener">VirES Service Terms</a> |
-        <a style="display:inline; margin-left:5px;" href="/privacy_notice" target="_blank_">Privacy Notice</a> |
+        <a style="display:inline; margin-left:5px;" href="/privacy_notice" target="_blank" rel="noopener">Privacy Notice</a> |
         <a style="display:inline; margin-left:5px;" href="/changelog" target="_blank" rel="noopener">New release information</a>
     </div>
     <p style="text-align:right;margin-right:1em;">Service version: {{ version }}</p>
